@@ -1,0 +1,110 @@
+[
+  {
+    "companyNumber": "17560060",
+    "companyName": "4 CORNERS FINANCIAL PLANNING LIMITED",
+    "companyStatus": "active",
+    "companyStatusDetail": null,
+    "companyType": "ltd",
+    "companySubtype": null,
+    "jurisdiction": "england-wales",
+    "dateOfCreation": "2026-11-03",
+    "dateOfCessation": null,
+    "registeredOfficeAddress": {
+      "careOf": null,
+      "poBox": null,
+      "premises": null,
+      "addressLine1": "15 Neptune Court",
+      "addressLine2": "Vanguard Way",
+      "locality": "Cardiff",
+      "region": null,
+      "postalCode": "CF24 5PJ",
+      "country": "United Kingdom"
+    },
+    "sicCodes": [
+      "70221"
+    ],
+    "previousCompanyNames": [],
+    "accounts": {
+      "nextDue": "2028-08-03",
+      "nextMadeUpTo": "2027-11-30",
+      "overdue": false,
+      "lastAccountsMadeUpTo": null,
+      "lastAccountsType": null,
+      "accountingReferenceDate": {
+        "day": "30",
+        "month": "11"
+      }
+    },
+    "confirmationStatement": {
+      "nextDue": "2027-11-16",
+      "nextMadeUpTo": "2027-11-02",
+      "overdue": false,
+      "lastMadeUpTo": null
+    },
+    "hasCharges": false,
+    "hasInsolvencyHistory": false,
+    "canFile": true,
+    "officers": [
+      {
+        "name": "REES, Trystan",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 6,
+          "year": 1994
+        },
+        "appointedOn": "2026-11-03",
+        "resignedOn": null,
+        "countryOfResidence": "Wales",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "12",
+          "addressLine1": "Lady Housty Avenue",
+          "addressLine2": "Newton",
+          "locality": "Swansea",
+          "region": null,
+          "postalCode": "SA3 4TS",
+          "country": "Wales"
+        },
+        "identification": null
+      }
+    ],
+    "officersCount": 2,
+    "personsWithSignificantControl": [
+      {
+        "name": "Mr Gareth Huw Tregidon",
+        "kind": "individual-person-with-significant-control",
+        "notifiedOn": "2026-11-03",
+        "ceasedOn": null,
+        "naturesOfControl": [
+          "ownership-of-shares-25-to-50-percent",
+          "voting-rights-25-to-50-percent",
+          "right-to-appoint-and-remove-directors"
+        ],
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1966
+        },
+        "nationality": "British",
+        "countryOfResidence": "Wales",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "33",
+          "addressLine1": "Heol Merioneth",
+          "addressLine2": "Boverton",
+          "locality": "Llantwit Major",
+          "region": null,
+          "postalCode": "CF61 2GS",
+          "country": "Wales"
+        },
+        "statement": null
+      }
+    ],
+    "pscCount": 2,
+    "source": "companies-house-api",
+    "fetchedAt": "2026-11-25T03:50:36.713Z"
+  }
+]
