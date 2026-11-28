@@ -75,4 +75,6 @@ Same family, different cut:
 - [UK New Companies Feed — New Incorporations (Live)](https://github.com/Apitory/uk-new-companies-feed) — run it on Apify: https://apify.com/apitory/uk-new-companies-feed
 - [UK Company KYB Check — Officers + PSC (Live)](https://github.com/Apitory/uk-company-kyb-check) — run it on Apify: https://apify.com/apitory/uk-company-kyb-check
 
+- [UK Companies by SIC Code — Industry Finder (Live)](https://github.com/Apitory/uk-companies-by-sic) — run it on Apify: https://apify.com/apitory/uk-companies-by-sic
+
 Full catalogue: https://apitory.com · All Actors: https://apify.com/apitory · All projects: https://github.com/Apitory
