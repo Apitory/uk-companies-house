@@ -64,7 +64,7 @@ A **full record costs $0.001 per company — $1.00 per 1,000**. Company-only rec
 
 **[UK Companies House — Full Records — Apify Store](https://apify.com/apitory/uk-companies-house)**
 
-Two things worth knowing, from the listing: the register contains **no email addresses, phone numbers, or websites** — this Actor does not invent them. And officer and PSC entries are personal data held on a public register: use them for KYC/KYB, due diligence, and company research; you are responsible for your own UK GDPR / PECR compliance, and this data must not be treated as a marketing contact list. Support: apitoryhq@gmail.com.
+Two things worth knowing, from the listing: the register contains **no email addresses, phone numbers, or websites** — this Actor does not invent them. And officer and PSC entries are personal data held on a public register: use them for KYC/KYB, due diligence, and company research; you are responsible for your own UK GDPR / PECR compliance, and this data must not be treated as a marketing contact list. Support: support@apitory.com.
 
 ---
 
